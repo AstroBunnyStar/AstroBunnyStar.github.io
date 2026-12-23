@@ -1,7 +1,8 @@
 # AstroBunnyStar.github.io
 <https://astrobunnystar.github.io/>.
 
-MY SITE!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+MY SITE!!!!!!
+Feel Free to use for your site! :D
 
 ## Credits
 
